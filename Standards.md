@@ -10,7 +10,7 @@ The following units should be used throughout the code whenever possible in orde
 * Volts
 * Amps
 
-This applies to compound units as well (i.e. use foot-pounds instead of newton-meters, _degrees per second instead of rpm_, etc.
+This applies to compound units as well (i.e. use foot-pounds instead of newton-meters, **degrees per second instead of rpm**, etc.
 
 Percent is also a "unit" that is commonly used when referring to things like voltage. In general, this term usually means a value ranging from -1 to 1, where -1 corresponds to -MAX_VALUE and 1 corresponds to MAX_VALUE.
 
