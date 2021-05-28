@@ -1,3 +1,3 @@
 Welcome to the SwerveLibrary wiki!
 
-This is the place where standards, software outlines, usage tutorials, and more will be documented. Stay tuned...
+This is where we will put the primary documentation for using this library. It is currently under construction.
