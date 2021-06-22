@@ -43,4 +43,4 @@ SwerveController swerveController = new SwerveController("swerve.toml", swerveGy
 
 # Updating
 
-The key method for `SwerveController` is `update()`. It does most of the computation, issues commands to motors, updates NetworkTables, and anything else that needs to happen on every code cycle. Because it is applying the controls specified by other methods, it is recommended that it is called at the end of the loop of code. In `TimedRobot`, this can typically be accomplished by placing it in `RobotPeriodic()`. For command-based code, the example project shows the recommended method for doing this.
+The key method for `SwerveController` is `update()`. It does most of the computation, issues commands to motors, updates NetworkTables, and anything else that needs to happen on every code cycle. Because it is applying the controls specified by other methods, it is recommended that it is called at the end of the loop of code. In `TimedRobot`, this can typically be accomplished by placing it at the end of `RobotPeriodic()`. For command-based code, the example project shows the recommended method for doing this.
