@@ -11,7 +11,7 @@ Swerve configs are built off the idea of templates. There are 4 types of templat
 - Sensor
 - Module
 
-Using a template auto-populates the rest of that objects configuration with default values from within the library. All gyro, motor, and sensor configurations must have a template because they signal to the code how to construct that object. For modules, the template is optional but strongly recommended if one for your brand of module is available.
+Using a template auto-populates the rest of that objects configuration with default values from within the library. The choice of template may also affect which fields are available/required. All gyro, motor, and sensor configurations must have a template because they signal to the code how to construct that object. For modules, the template is optional but strongly recommended if one for your brand of module is available.
 
 # Example
 
