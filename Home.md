@@ -18,7 +18,7 @@ on how to do this.
 
 # Configuration
 
-SwerveLibrary is configured using a [toml](toml.io) file. This file should be placed in the `src/main/deploy` directory of the robot project, where it will be automatically transferred and updated on the robot when code is deployed.
+SwerveLibrary is configured using a [toml](https://toml.io) file. This file should be placed in the `src/main/deploy` directory of the robot project, where it will be automatically transferred and updated on the robot when code is deployed.
 
 For information on how to write the config file, see the configuration page.
 
