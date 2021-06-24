@@ -6,7 +6,7 @@ Follow these steps to do the calibration.
 
 1. Deploy code to the robot with all offsets set to 0
 2. Make sure the modules are lined up
-3. Using the NetworkTables viewer of your choice, read the `swerveLibrary.modules.<moduleId>.azimuthPosition` value for each module. The moduleId is determined by the order of the modules in the config.
+3. Using the NetworkTables viewer of your choice, read the `swerveLibrary.modules.<moduleId>.azimuthPosition` value for each module. The `moduleId` is determined by the order of the modules in the config.
 4. Insert the azimuth value from NetworkTables as-is into the offset field. Include 1-2 digits past the decimal.
 
 # Alignment with Diff Swerve 2021
