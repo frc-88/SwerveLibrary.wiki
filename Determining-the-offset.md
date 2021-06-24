@@ -1,6 +1,6 @@
 All commonly used azimuth sensors in FRC do not have any way to mechanically line up their zero point. Because of this, an offset for each module needs to be configured.
 
-Doing this requires lining up all modules so that they are pointing towards the front of the robot. Precision during this process will improve the performance of your swerve drive. `SwerveController.setCoastEnabled()` can be used to make turning the modules easier if the robot is on while this is happening.
+Doing this requires lining up all modules so that they are pointing towards the front of the robot. Precision during this process will improve the performance of your swerve drive. `SwerveController.setCoast()` can be used to make turning the modules easier if the robot is on while this is happening.
 
 Follow these steps to do the calibration.
 
