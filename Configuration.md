@@ -1,6 +1,6 @@
 This library is fully customizable through the configuration file. In addition to required information like module locations and CAN IDs, essentially all parameters to the SwerveLibrary can be customized, such as PID constants or sensor type.
 
-For more information about the format of the swerve config, see the [TOML homepage](toml.io).
+For more information about the format of the swerve config, see the [TOML homepage](https://toml.io).
 
 # Templates
 
